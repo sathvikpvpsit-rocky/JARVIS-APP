@@ -2,7 +2,7 @@
 
 <img src="docs/images/icon.png" alt="Jarvis" width="96" />
 
-# Jarvis
+# JARVIS-APP
 
 **A voice assistant for Android that uses your phone for you.**
 
@@ -25,6 +25,8 @@ Say *"Hey Jarvis, text Mum I'm on my way"* and Jarvis opens the app, finds the c
 </div>
 
 ---
+
+> **Fork notice:** This project is a modified derivative of [judejulius/jarvis](https://github.com/judejulius/jarvis). Original copyright notices are retained; this fork is distributed under GPL-3.0-only.
 
 ## Table of contents
 
@@ -120,7 +122,7 @@ Routine steps run locally on an unlocked phone. If a step fails, Jarvis tells yo
 - An API key for a cloud model, **or** a computer running LM Studio or Ollama.
 
 ### Download
-1. Get the latest `Jarvis-*.apk` from [**Releases**](https://github.com/sathvikpvpsit-rocky/JARVIS-APP/releases).
+1. Get the latest `JARVIS-APP-*.apk` from [**Releases**](https://github.com/sathvikpvpsit-rocky/JARVIS-APP/releases).
 2. Open it on your phone. If asked, allow your browser or file manager to **install unknown apps**.
 3. Open Jarvis and follow the setup walkthrough.
 
@@ -212,7 +214,7 @@ You need **JDK 17+** and the **Android SDK** (API 35). Android Studio provides b
 
 ```bash
 git clone https://github.com/sathvikpvpsit-rocky/JARVIS-APP.git
-cd jarvis
+cd JARVIS-APP
 ./gradlew assembleDebug        # the first build downloads sherpa-onnx (50 MB)
 adb install -r app/build/outputs/apk/debug/app-universal-debug.apk
 ```
@@ -229,7 +231,7 @@ You can also run the voice pipeline against the real speech engine and models on
 ## Project structure
 
 ```
-app/src/main/java/com/jarvis/assistant/
+app/src/main/java/com/sathvik/jarvisapp/
 ├── agent/
 │   ├── PhoneAgent.kt              # the agent loop, system prompt and tools
 │   ├── Llm.kt                     # ChatSession interface and connection test
@@ -319,11 +321,6 @@ Copyright (C) 2026 Mohammad Joud Julius.
 
 Jarvis is free software under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only). You can use it, study it, change it and share it. If you share a changed version, or an app that includes Jarvis's code, you must release its source code under the same licence. It comes with no warranty.
 
-To use Jarvis in a closed-source product, or anywhere you can't follow the GPL, a separate commercial licence is available from the copyright holder; open an issue to ask.
+
 
 Versions up to and including commit `746f3a4` (8 December 2026) were released under the MIT License and stay available under it. See [NOTICE](NOTICE).
-
-<div align="center">
-<br />
-If Jarvis is useful to you, please consider giving it a star.
-</div>

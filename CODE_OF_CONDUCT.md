@@ -24,6 +24,6 @@ This applies in all project spaces (issues, pull requests, discussions) and when
 
 ## Reporting
 
-If someone's behaviour concerns you, contact the maintainers privately at **judejulius12@gmail.com**. All reports will be reviewed promptly and kept confidential. Maintainers may remove comments, commits or other contributions, and may temporarily or permanently ban anyone whose behaviour breaks this code.
+If someone's behaviour concerns you, contact the maintainers privately at **sathvikpvpsit@gmail.com**. All reports will be reviewed promptly and kept confidential. Maintainers may remove comments, commits or other contributions, and may temporarily or permanently ban anyone whose behaviour breaks this code.
 
 The full text of the Contributor Covenant, including the enforcement guidelines, is at https://www.contributor-covenant.org/version/2/1/code_of_conduct/.

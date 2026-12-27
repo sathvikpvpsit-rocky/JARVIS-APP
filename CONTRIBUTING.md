@@ -1,4 +1,4 @@
-# Contributing to Jarvis
+# Contributing to JARVIS-APP
 
 Thanks for helping. Every kind of contribution counts: bug reports, testing on your phone, ideas, documentation, translations and code.
 
@@ -19,7 +19,7 @@ You need:
 
 ```bash
 git clone https://github.com/sathvikpvpsit-rocky/JARVIS-APP.git
-cd jarvis
+cd JARVIS-APP
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/debug/app-universal-debug.apk
 ```
@@ -55,7 +55,7 @@ The real-engine tests also cover conversation: Jarvis's own echo must never inte
 
 ## Pull requests
 
-1. Fork the repo and create a branch from `master`, e.g. `fix/battery-step-xiaomi` or `feat/custom-wake-word`.
+1. Fork the repo and create a branch from `main`, e.g. `fix/battery-step-xiaomi` or `feat/custom-wake-word`.
 2. Keep each pull request focused on one change. Small PRs get reviewed faster.
 3. Make sure `./gradlew testDebugUnitTest lintDebug` passes. CI runs both.
 4. Add or update tests when you change behaviour.
@@ -99,4 +99,4 @@ To sign releases, add these repository secrets: `KEYSTORE_BASE64` (your `.jks` f
 
 ## Licence
 
-Jarvis is licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only), and the copyright holder also offers it under a separate commercial licence (see [NOTICE](NOTICE)). By sending a contribution, you agree that it is licensed under the GPL-3.0, and you grant the copyright holder, Mohammad Joud Julius, a perpetual, worldwide, royalty-free, non-exclusive, irrevocable right to use, change and license your contribution under other terms, including commercial licences. You keep the copyright in your contribution. Only send work that you have the right to license this way.
+Jarvis is licensed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only). Original copyright notices remain in place. Contributions to this fork are accepted under GPL-3.0-only; contributors retain copyright in their contributions. Please submit only work you have the right to license under those terms.

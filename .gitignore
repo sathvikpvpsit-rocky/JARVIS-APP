@@ -1,35 +1,42 @@
-# Gradle files
-.gradle/
+# Build output
 build/
+.gradle/
 .kotlin/
+*.apk
+*.aab
 
-# Local configuration file (sdk path, etc)
+# Local machine settings
 local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
+.idea/
+*.iml
+.DS_Store
 captures/
+# Android Studio native build output
 .externalNativeBuild/
 .cxx/
-*.aab
-*.apk
 output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
+*.hprof
 
-# Keystore files
+# Local Google Services configuration
+google-services.json
+
+# Downloaded by the build (see app/build.gradle.kts)
+app/libs/*.aar
+app/libs/*.part
+
+# Signing keys: never commit these
 *.jks
 *.keystore
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# Optional native engine and models for RealEngineTest (see CONTRIBUTING.md)
+/test-native/*
+!/test-native/README.md
 
-# Android Profiling
-*.hprof
+# JVM crash logs
+hs_err_pid*.log
+
+# Native server executables compiled by scripts/build-llama-android.sh
+/app/src/main/jniLibs/*/libllama_server.so

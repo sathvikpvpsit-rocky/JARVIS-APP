@@ -1,4 +1,4 @@
-# Security Policy
+# JARVIS-APP Security Policy
 
 Jarvis can read your screen and act on your phone, so security matters a lot here.
 
@@ -6,7 +6,7 @@ Jarvis can read your screen and act on your phone, so security matters a lot her
 
 **Please don't open a public issue for security problems.**
 
-Report it privately through [GitHub's private vulnerability reporting](../../security/advisories/new) (Security tab → *Report a vulnerability*), or email **judejulius12@gmail.com**.
+Report it privately through [GitHub's private vulnerability reporting](../../security/advisories/new) (Security tab → *Report a vulnerability*), or email **sathvikpvpsit@gmail.com**.
 
 Please include:
 - what the problem is and what an attacker could do with it

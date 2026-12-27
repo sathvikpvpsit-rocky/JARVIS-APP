@@ -212,7 +212,7 @@ class CloudVoiceTest {
     @Test
     fun openAiReusesTheKeyFromAnOpenAiModel() {
         val settings = Settings(ctx)
-        settings.saveProfile(com.sathvik.jarvisapp.ModelProfile(id = "m1", name = "GPT", providerId = "openai", baseUrl = "https://api.openai.com/v1", apiKey = "<YOUR_API_KEY>", model = "gpt-5", effort = ""))
-        assertEquals("<YOUR_API_KEY>", settings.cloudVoice("openai").apiKey)
+        settings.saveProfile(com.sathvik.jarvisapp.ModelProfile(id = "m1", name = "GPT", providerId = "openai", baseUrl = "https://api.openai.com/v1", apiKey = "sk-from-model", model = "gpt-5", effort = ""))
+        assertEquals("sk-from-model", settings.cloudVoice("openai").apiKey)
     }
 }
